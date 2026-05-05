@@ -1,0 +1,13 @@
+target/
+.settings/
+.classpath
+.project
+.metadata/
+*.class
+*.log
+.DS_Store
+.maven/
+
+# Credentials — never commit to version control
+src/main/resources/db.properties
+src/main/resources/email.properties
